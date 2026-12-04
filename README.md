@@ -37,3 +37,10 @@ Because GitHub Releases has a 2 GB limit per file, **Emux 1.0** is split into mu
 - Base: Ubuntu 26.04 LTS (`x86_64`)
 - Desktop Environment: GNOME (Dark Mode)
 - Customization Tool: [Cubic (Custom Ubuntu ISO Creator)](https://launchpad.net)
+  
+---
+
+## Suport / Contact
+- Email: karae8747@gmail.com
+
+
